@@ -1,5 +1,0 @@
-# Redirect www to non-www
-https://www.guardyn.co/* https://guardyn.co/:splat 301!
-
-# SPA fallback (if needed for future React/Vue app)
-# /* /index.html 200
